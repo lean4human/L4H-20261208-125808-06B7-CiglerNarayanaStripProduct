@@ -24,6 +24,30 @@
           "value": "这两条恒等式将无高度限制的 Narayana 级数与 q=-1 的带符号 Narayana 级数的乘积关系推广到两族有高度限制的 Dyck 路径，将条带内加权路径计数和整数多项式系数的生成级数分解联系起来。"
         }
       },
+      "review": {
+        "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+        "correspondence": {
+          "conclusion": "For each of heights 4m and 4m+1, the ordinary series with squared parameters equals the signed series times its simultaneous sign substitution.",
+          "correspondence": "Power series equality is coefficientwise. Doubling exponents gives lhsCoeff, and the finite Cauchy sum using the two signs gives rhsCoeff.",
+          "definitions": "The source’s strip Dyck paths and arrival weights are represented by IsStripDyck, weight, tauPlus and tauMinus. The two finite weighted sums define the series coefficients.",
+          "hypotheses": "The block index is a positive integer. Path semilengths and coefficient degrees are nonnegative, and both ends of the height interval are included.",
+          "reviewer": "site-review-ReXDuSDhV1QTR_pzgWc1v6EYgzSCf33Krfb1dYSiKAw",
+          "scope": "Both statements in (79), equivalent to the pair in v1 (62). The cycle-walk and polynomial expansion conjectures address distinct claims.",
+          "source_statement": "Johann Cigler, arXiv:2608.03363v2, §4, Conjecture 2, equation (79), p. 20, and v1, §4, Conjecture 1, equation (62), p. 17."
+        },
+        "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+        "domains": "The strip, semilength and series degree use natural indices, prefix heights use integers, and path weights and coefficients use Polynomial ℤ.",
+        "evidence": {
+          "audit_sha256": "67e650e20193e99433df0726471e84968fcfedb0d25f8419e292d772df755e66",
+          "owner_pull_request": 1,
+          "proposal_sha256": "966b5bc44b34ba4bb8597e5ba810360ab0308f92c108ddfda1470d625d27577d"
+        },
+        "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+        "preparer": "site-publication-475b847188ac6c7de0345c57641a864b2db97361",
+        "reviewer": "site-review-ReXDuSDhV1QTR_pzgWc1v6EYgzSCf33Krfb1dYSiKAw",
+        "source_sha256": "e852483619292fa09e573ade9df184cca61fd6e426c520beeffbc837617e415a",
+        "target_digest": "ad809e84d2a356e23eae03fcb9a3202811fad14b61c33db9a0261b32e8d277b4"
+      },
       "source": {
         "authors": [
           "Johann Cigler"
@@ -34,7 +58,7 @@
         "revision": "475b847188ac6c7de0345c57641a864b2db97361",
         "sha256": "e852483619292fa09e573ade9df184cca61fd6e426c520beeffbc837617e415a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ad809e84d2a356e23eae03fcb9a3202811fad14b61c33db9a0261b32e8d277b4"
     }
   }

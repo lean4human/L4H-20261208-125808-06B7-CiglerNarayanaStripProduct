@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "bounded-dyck-paths",
+      "conclusion": "The selected paths are exactly the weighted Dyck paths of equation (14).",
+      "definitions": "Boolean true and false give signed increments +1 and -1. The sum of the first k signed increments is the height after step k.",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "A path has length 2n, ends at zero and stays in the inclusive strip.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "Every prefix k from zero through the path length is checked.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "arrival-weights",
+      "conclusion": "The product uses precisely the weights in §1, p. 2.",
+      "definitions": "The height after step i+1 is the arrival height of the step indexed by i. On valid paths the conversion to a natural number preserves that height.",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "Each step has the sign fixed by its Boolean entry. A down-step in the strip arrives at a nonnegative height.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "The product runs over all actual indices i from zero through p.length minus one.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "periodic-weights",
+      "conclusion": "The two sequences agree with equations (31) and (36).",
+      "definitions": "Even and odd residues give the two ordinary weights. The four residues modulo four give 1, X, -1, -X.",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "The coefficient indeterminate X represents the source parameter t.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "All natural arrival heights are assigned a weight.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "semilength-coefficients",
+      "conclusion": "The path sum gives the coefficients of the two series in equations (50)–(52).",
+      "definitions": "List.ofFn realizes the word associated to a function and enumerates each word exactly once.",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "Only valid paths contribute their product. The invalid words contribute zero.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "All Boolean words of length 2n are enumerated for each n.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "squared-series",
+      "conclusion": "The left coefficient of each identity is translated over the full degree range.",
+      "definitions": "Replacing z by z squared doubles every series exponent, and polynomial composition replaces t by t squared.",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "When N is even, N/2 is its unique preimage under doubling.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "Every coefficient degree N is included.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "signed-series-product",
+      "conclusion": "The right coefficient incorporates both sign substitutions in equation (79).",
+      "definitions": "The second factor composes its polynomial with -X and scales degree N-i by (-1)^(N-i).",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "The range bound ensures N-i is the complementary nonnegative degree.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "Every i from zero to N contributes once in the Cauchy product.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The prefix conditions include height zero and the upper boundary. The empty path has product 1. N=0 is the constant coefficient, odd N give zero on the left, and the smallest block m=1 contains heights 4 and 5.",
+      "clause": "both-height-families",
+      "conclusion": "The conjunction states the complete equation (79), with precisely the two source height families.",
+      "definitions": "Formal power series over integer polynomials are determined by all of their coefficients.",
+      "dependencies": "The frozen target imports Mathlib polynomial basics and evaluation definitions. Its path and coefficient definitions are included in the file. The TrureTuring result is the later proof.",
+      "hypotheses": "The sole block restriction is 1 ≤ m.",
+      "nonvacuity": "The index domains contain m=1 and N=0. At both heights the path of length zero contributes 1, and UD contributes 1 in semilength one. At height four the path UUUUDDDD meets the upper boundary and is included.",
+      "quantifiers": "All positive blocks m and all nonnegative degrees N at each of the two heights.",
+      "scope_and_credit": "Johann Cigler proposed the paired identities in August 2026 in arXiv:2608.03363v1 and retained them in the September revision. His v2 text displays the cases h=4 and h=5 on pp. 18–19 and cites his earlier work for the unrestricted identity (6). The complete bounded result is recorded in TrureTuring Blueprint Theorem 1.1 at 6a8f937d37846efcc7c664305f7b5038f5239c57.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "966b5bc44b34ba4bb8597e5ba810360ab0308f92c108ddfda1470d625d27577d",
+  "repository": "lean4human/L4H-20261208-125808-06B7-CiglerNarayanaStripProduct",
+  "reviewer_operation": "site-review-ReXDuSDhV1QTR_pzgWc1v6EYgzSCf33Krfb1dYSiKAw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The English manuscript, Chinese publication statement and Lean proposition express both complete identities from §4. The seven clauses account for the path domain, arrival weights, both periodic sequences, weighted sums, square substitution, signed Cauchy product and the two height families. The individual finite height examples and the unrestricted equation are credited in the source readings.",
+  "source_digest": "e852483619292fa09e573ade9df184cca61fd6e426c520beeffbc837617e415a",
+  "target_id": "proposition"
+}
