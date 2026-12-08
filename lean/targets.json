@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-125808-06B7-CiglerNarayanaStripProduct",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\Delta_{2n}^{(h)}$ be the set of Dyck paths of length $2n$ whose heights stay in $0\\le y\\le h$. A path starts and finishes at height zero and takes unit up-steps and down-steps. The weight of an up-step is $1$ and the weight of a down-step from height $k+1$ to height $k$ is the $k$-th entry (starting at $k=0$) of the chosen weight sequence.\n\nUse the following two periodic weight sequences.\n\n$$\n\\tau^+(t)=(1,t,1,t,\\ldots),\\qquad\n\\tau^-(t)=(1,t,-1,-t,1,t,-1,-t,\\ldots).\n$$\n\nWrite $C_n^{(h)}(t)$ and $c_n^{(h)}(t)$ for the sums of the corresponding path weights (products of step weights) over $\\Delta_{2n}^{(h)}$, with the empty path having weight $1$. Define the formal power series\n\n$$\nC^{(h)}(t,z)=\\sum_{n\\ge0}C_n^{(h)}(t)z^n,\\qquad\nc^{(h)}(t,z)=\\sum_{n\\ge0}c_n^{(h)}(t)z^n.\n$$\n\nProve that for every integer $m\\ge1$ both identities hold in $\\mathbb Z[t][[z]]$.\n\n$$\n\\begin{aligned}\nC^{(4m)}(t^2,z^2)&=c^{(4m)}(t,z)c^{(4m)}(-t,-z),\\\\\nC^{(4m+1)}(t^2,z^2)&=c^{(4m+1)}(t,z)c^{(4m+1)}(-t,-z).\n\\end{aligned}\n$$\n\nEquivalently, for each $h\\in\\{4m,4m+1\\}$ and every integer $N\\ge0$, the following equality holds in $\\mathbb Z[t]$.\n\n$$\n\\begin{cases}\nC_{N/2}^{(h)}(t^2),&N\\text{ even},\\\\\n0,&N\\text{ odd}\n\\end{cases}\n=\\sum_{i=0}^N c_i^{(h)}(t)(-1)^{N-i}c_{N-i}^{(h)}(-t).\n$$",
+          "title": "Cigler’s Conjecture 2 on the Narayana Strip Product at Heights 4m and 4m+1",
+          "value": "The identities extend the unrestricted Narayana and signed q=-1 Narayana product relation to two infinite families of bounded Dyck paths. They connect weighted path enumeration in strips with a factorization of generating series over integer polynomials."
+        },
+        "zh": {
+          "statement": "设 $\\Delta_{2n}^{(h)}$ 是长度为 $2n$、高度始终满足 $0\\le y\\le h$ 的 Dyck 路径集合。路径从高度零出发并回到高度零，每步向上或向下移动一个单位。上步权重为 $1$，从高度 $k+1$ 降到高度 $k$ 的下步权重为所选权重序列的第 $k$ 项（从 $k=0$ 开始编号）。\n\n考虑以下两个周期性权重序列。\n\n$$\n\\tau^+(t)=(1,t,1,t,\\ldots),\\qquad\n\\tau^-(t)=(1,t,-1,-t,1,t,-1,-t,\\ldots).\n$$\n\n分别以 $C_n^{(h)}(t)$ 和 $c_n^{(h)}(t)$ 表示 $\\Delta_{2n}^{(h)}$ 中所有路径在两种权重下的权重之和。路径权重是各步权重的乘积，空路径的权重为 $1$。定义形式幂级数\n\n$$\nC^{(h)}(t,z)=\\sum_{n\\ge0}C_n^{(h)}(t)z^n,\\qquad\nc^{(h)}(t,z)=\\sum_{n\\ge0}c_n^{(h)}(t)z^n.\n$$\n\n证明对每个整数 $m\\ge1$，下列两式在 $\\mathbb Z[t][[z]]$ 中同时成立。\n\n$$\n\\begin{aligned}\nC^{(4m)}(t^2,z^2)&=c^{(4m)}(t,z)c^{(4m)}(-t,-z),\\\\\nC^{(4m+1)}(t^2,z^2)&=c^{(4m+1)}(t,z)c^{(4m+1)}(-t,-z).\n\\end{aligned}\n$$\n\n等价地，对每个 $h\\in\\{4m,4m+1\\}$ 和每个整数 $N\\ge0$，以下等式在整数多项式环 $\\mathbb Z[t]$ 中成立。\n\n$$\n\\begin{cases}\nC_{N/2}^{(h)}(t^2),&N\\text{ 为偶数},\\\\\n0,&N\\text{ 为奇数}\n\\end{cases}\n=\\sum_{i=0}^N c_i^{(h)}(t)(-1)^{N-i}c_{N-i}^{(h)}(-t).\n$$",
+          "title": "Johann Cigler 猜想 2：高度为 4m 和 4m+1 的 Narayana 条带级数乘积公式",
+          "value": "这两条恒等式将无高度限制的 Narayana 级数与 q=-1 的带符号 Narayana 级数的乘积关系推广到两族有高度限制的 Dyck 路径，将条带内加权路径计数和整数多项式系数的生成级数分解联系起来。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Johann Cigler"
+        ],
+        "locator": "arXiv:2608.03363v2, §4, Conjecture 2, equation (79), p. 20. In v1, §4, Conjecture 1, equation (62), p. 17.",
+        "path": "README.md",
+        "prior_credit": "Johann Cigler proposed the two identities on 4 August 2026 in v1 and retained them as Conjecture 2 in v2. The source gives the special case of height 4 in §4, p. 18 and the unrestricted analogue in equation (6). The full coefficientwise result for both height families is formalized in TrureTuring, commit 6a8f937d37846efcc7c664305f7b5038f5239c57, declaration D5.S3.Combinatorics.NarayanaStrip.CiglerStripProduct.result, with corresponding Blueprint Theorem 1.1.",
+        "revision": "475b847188ac6c7de0345c57641a864b2db97361",
+        "sha256": "e852483619292fa09e573ade9df184cca61fd6e426c520beeffbc837617e415a"
+      },
+      "state": "preparing",
+      "target_digest": "ad809e84d2a356e23eae03fcb9a3202811fad14b61c33db9a0261b32e8d277b4"
+    }
+  }
 }
